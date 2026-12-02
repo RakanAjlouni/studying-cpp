@@ -106,4 +106,6 @@
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/Variables/Variables.vcxproj" Id="f38ba4ac-b3b1-45a5-86a2-468f7c654693" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/Variables2/Variables2.vcxproj" Id="746254b4-b2c4-4e13-9da5-826748c124ea" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/variable_scope_local_global/variable_scope_local_global.vcxproj" Id="142b65f6-398c-4521-b2fe-1221e9f1017d" />
+  <Project Path="factorial_of_n/factorial_of_n.vcxproj" Id="b76b9a77-3e87-4b7c-ab95-ea6e05b643bf" />
+  <Project Path="print_sum_even_numbers_from_1_to_n/print_sum_even_numbers_from_1_to_n.vcxproj" Id="469c96bc-a25a-46a9-8a84-8493757fdd14" />
 </Solution>
