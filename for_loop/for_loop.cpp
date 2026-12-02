@@ -10,7 +10,8 @@ int main()
 		cout << "Rakan Ajlouni" << endl;
 	}
 
-	cout << "Odd numbers: \n";
+	cout << "\nOdd numbers: \n";
+	cout << "-----------------------\n";
 
 
 	for (int i = 1; i <= 10; i = i + 2)
@@ -19,7 +20,8 @@ int main()
 	}
 
 	cout << "Even numbers: \n";
-	
+	cout << "-----------------------\n";
+
 	for (int i = 0; i <= 10; i = i + 2)
 	{
 		cout << i << "\n\n";
