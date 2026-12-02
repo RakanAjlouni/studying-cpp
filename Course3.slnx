@@ -35,7 +35,10 @@
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/day_of_week/day_of_week.vcxproj" Id="d0e1445d-59f6-440c-8713-100ade9baee8" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/enums/enums.vcxproj" Id="3376b108-4cbb-469f-ab55-9727723d15cf" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/enums_with_if_statemens/enums_with_if_statemens.vcxproj" Id="fa4bf78b-df2d-4281-9d74-0d3051896e8c" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/enums_with_if_statements_countries/enums_with_if_statements_countries.vcxproj" Id="96e8d715-9eca-40cc-907c-78a3ebbf5642" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/enums_with_switch_case_statement/enums_with_switch_case_statement.vcxproj" Id="e0c41fd3-b6f4-41c9-928b-2ca9ddbe7bbc" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/EscapeSequences/EscapeSequences.vcxproj" Id="4be79113-4f6c-45f0-8ddb-5a765ced7e40" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/for_loop/for_loop.vcxproj" Id="2c4dda1d-2891-490e-9615-47d14a8b5fb7" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/functions/functions.vcxproj" Id="2dceccad-2f17-41ab-87dc-ac22103a5437" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/functions_homework/functions_homework.vcxproj" Id="c5b92d31-debb-427d-b82d-6977ce9cfb34" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/functions_vs_procedures_homework/functions_vs_procedures_homework.vcxproj" Id="d18ec632-9528-4163-878d-f911e98cb332" />
@@ -62,6 +65,7 @@
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/logical_operators/logical_operators.vcxproj" Id="363cafae-8875-44bb-89f7-8602bcc873e9" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/monthly_loan_installment/monthly_loan_installment.vcxproj" Id="d635f2dd-4b99-4db6-a7aa-2feb66267223" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/month_of_year/month_of_year.vcxproj" Id="e4002766-14dc-43ef-ac12-e5a7c6e1b3a3" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/nested_functions_with_enums/nested_functions_with_enums.vcxproj" Id="047e65cb-d6d5-4241-b7b1-8a0bb9667868" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/netsted_structers_and_enums/netsted_structers_and_enums.vcxproj" Id="85a225d3-43c3-4c49-840c-39fe453b99b2" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/parameters_inside_functions/parameters_inside_functions.vcxproj" Id="3c473b94-42b3-44f4-9b09-06107e961f01" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/pass_fail/pass_fail.vcxproj" Id="4d56c2eb-897d-47af-abf0-14673c68d8c0" />
@@ -73,6 +77,9 @@
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/prefix_vs_postfix/prefix_vs_postfix.vcxproj" Id="4e3b109c-6474-40c2-90cd-89aefa6681bb" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/print_name/print_name.vcxproj" Id="51fa39cb-874a-4c50-aeb7-e6df5eba5892" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/print_name_function/print_name_function.vcxproj" Id="7055e5e2-6110-4e1b-8554-6f7f4288cd29" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/print_numbers_from_1_to_n/print_numbers_from_1_to_n.vcxproj" Id="dd03ed7f-5a68-4db2-a1e1-0e924c80b520" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/print_numbers_from_n_to_1/print_numbers_from_n_to_1.vcxproj" Id="01986435-0909-4d52-8dfd-f8490692ab19" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/print_sum_odd_numbers_from_1_to_n/print_sum_odd_numbers_from_1_to_n.vcxproj" Id="7fca79c4-81e1-4412-9753-a28bdbd70825" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/read_strings_with_spaces/read_strings_with_spaces.vcxproj" Id="40e04199-d8e2-4dec-927f-30293d16b726" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/rectangle_area/rectangle_area.vcxproj" Id="27673f7d-20c3-4984-b6bb-cd2b8f144054" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/rectangle_area_through_diagonal_and_side_area/rectangle_area_through_diagonal_and_side_area.vcxproj" Id="7f4201b9-84f1-4815-8428-77b30ec2401b" />
@@ -90,6 +97,8 @@
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/structures_and_functions_reusability/structures_and_functions_reusability.vcxproj" Id="7125f125-d094-488d-adfc-a1f71333c2b5" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/sum_of_3_numbers/sum_of_3_numbers.vcxproj" Id="22593022-0d5b-4784-9b11-8dfc048b81c3" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/swap_numbers/swap_numbers.vcxproj" Id="62434f6d-5f87-4d13-b5c3-00658c8984b6" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/switch_case_statement/switch_case_statement.vcxproj" Id="d0686ec8-4d41-4969-a3ae-7355e37d1fbf" />
+  <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/switch_case_statement_countries/switch_case_statement_countries.vcxproj" Id="28f51bbf-6b5b-41e8-bcab-7adbf24f759f" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/task_duration_in_seconds/task_duration_in_seconds.vcxproj" Id="f28d936b-352b-45a8-ab6f-58534440091c" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/triangle_area/triangle_area.vcxproj" Id="64294080-3ef1-47e4-bc31-aadd6ccc5be3" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/user_inputs/user_inputs.vcxproj" Id="341fb108-ac09-4c4e-afff-f534f59feb1c" />
@@ -97,12 +106,4 @@
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/Variables/Variables.vcxproj" Id="f38ba4ac-b3b1-45a5-86a2-468f7c654693" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/Variables2/Variables2.vcxproj" Id="746254b4-b2c4-4e13-9da5-826748c124ea" />
   <Project Path="D:/ProgrammingAdvicesRoadMap/FirstCPPCourse/Course3/variable_scope_local_global/variable_scope_local_global.vcxproj" Id="142b65f6-398c-4521-b2fe-1221e9f1017d" />
-  <Project Path="enums_with_if_statements_countries/enums_with_if_statements_countries.vcxproj" Id="96e8d715-9eca-40cc-907c-78a3ebbf5642" />
-  <Project Path="enums_with_switch_case_statement/enums_with_switch_case_statement.vcxproj" Id="e0c41fd3-b6f4-41c9-928b-2ca9ddbe7bbc" />
-  <Project Path="for_loop/for_loop.vcxproj" Id="2c4dda1d-2891-490e-9615-47d14a8b5fb7" />
-  <Project Path="nested_functions_with_enums/nested_functions_with_enums.vcxproj" Id="047e65cb-d6d5-4241-b7b1-8a0bb9667868" />
-  <Project Path="print_numbers_from_1_to_n/print_numbers_from_1_to_n.vcxproj" Id="dd03ed7f-5a68-4db2-a1e1-0e924c80b520" />
-  <Project Path="print_numbers_from_n_to_1/print_numbers_from_n_to_1.vcxproj" Id="01986435-0909-4d52-8dfd-f8490692ab19" />
-  <Project Path="switch_case_statement/switch_case_statement.vcxproj" Id="d0686ec8-4d41-4969-a3ae-7355e37d1fbf" />
-  <Project Path="switch_case_statement_countries/switch_case_statement_countries.vcxproj" Id="28f51bbf-6b5b-41e8-bcab-7adbf24f759f" />
 </Solution>
