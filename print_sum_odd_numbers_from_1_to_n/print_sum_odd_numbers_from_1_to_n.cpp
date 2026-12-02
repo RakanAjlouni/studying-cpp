@@ -25,7 +25,7 @@ void print_sum_of_odd_numbers(int number)
 
 int main()
 {
-	for_loop(user_number());
+	print_sum_of_odd_numbers(user_number());
 
 	return 0;
 }
